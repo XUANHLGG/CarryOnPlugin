@@ -1,0 +1,31 @@
+name: CarryOn
+version: "1.0-SNAPSHOT"
+main: com.tendoarisu.carryon.CarryOnPlugin
+api-version: 1.21
+authors: [tino964]
+description: A plugin to carry mobs and blocks including tile entities.
+softdepend: [ProtocolLib, GSit, RideMe-Plus]
+
+commands:
+  carryon:
+    description: Main command for CarryOn
+    usage: /carryon <subcommand>
+    permission: carryon.command
+    permission-message: You do not have permission to use this command.
+
+permissions:
+  carryon.use:
+    description: Allows using the carry mechanics
+    default: true
+  carryon.playercarry:
+    description: Allows carrying other players
+    default: true
+  carryon.playerleash:
+    description: Allows leashing players
+    default: true
+  carryon.playerleash.others:
+    description: Allows modifying leashes owned by other players
+    default: op
+  carryon.reload:
+    description: Allows reloading the config
+    default: op

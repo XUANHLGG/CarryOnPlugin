@@ -1,0 +1,123 @@
+# CarryOn 配置
+# 版本: 1.0
+
+# 通用设置
+pickup-distance: 2.0
+
+# 搬运玩家设置
+player-carry:
+  enabled: true
+  shift-to-dismount: true
+
+# 搬运方块显示
+carry-display:
+  # 玩家移动或转头时是否立即同步抱着的方块，减少等待下个 tick 的慢半拍
+  immediate-move-sync: true
+  # Display 实体传送插值时长，单位 tick；1 更平滑，0 最贴身但可能更抖
+  teleport-duration-ticks: 1
+  # Display 变换插值延迟，单位 tick；通常保持 0，-1 表示使用客户端默认
+  interpolation-delay-ticks: 0
+  # Display 变换插值时长，单位 tick；通常保持 0，调大会更平滑但更拖尾
+  interpolation-duration-ticks: 0
+
+# 栓玩家设置
+player-leash:
+  enabled: true
+  max-distance: 8.0
+  pull-strength: 0.35
+  allow-fence-anchor: true
+
+blacklisted-worlds:
+  - "example_world"
+
+# 生物堆叠
+mob-stacking:
+  enabled: true
+  # 最大堆叠数量，-1 表示无限制
+  max-stack-size: 5
+
+# 哪些实体可以被搬起；使用 ALL 表示全部生物
+allowed-entities:
+  - ALL
+
+# 哪些方块可以被搬起
+allowed-blocks:
+  - CHEST
+  - TRAPPED_CHEST
+  - BARREL
+  - ENDER_CHEST
+  - SHULKER_BOX
+  - FURNACE
+  - SMOKER
+  - BLAST_FURNACE
+  - CRAFTING_TABLE
+  - BOOKSHELF
+  - ANVIL
+  - COMMAND_BLOCK
+  - CHAIN_COMMAND_BLOCK
+  - REPEATING_COMMAND_BLOCK
+  - OAK_SIGN
+  - OAK_WALL_SIGN
+  - SPRUCE_SIGN
+  - SPRUCE_WALL_SIGN
+  - BIRCH_SIGN
+  - BIRCH_WALL_SIGN
+  - JUNGLE_SIGN
+  - JUNGLE_WALL_SIGN
+  - ACACIA_SIGN
+  - ACACIA_WALL_SIGN
+  - DARK_OAK_SIGN
+  - DARK_OAK_WALL_SIGN
+  - MANGROVE_SIGN
+  - MANGROVE_WALL_SIGN
+  - CHERRY_SIGN
+  - CHERRY_WALL_SIGN
+  - BAMBOO_SIGN
+  - BAMBOO_WALL_SIGN
+  - CRIMSON_SIGN
+  - CRIMSON_WALL_SIGN
+  - WARPED_SIGN
+  - WARPED_WALL_SIGN
+  - OAK_HANGING_SIGN
+  - OAK_WALL_HANGING_SIGN
+  - SPRUCE_HANGING_SIGN
+  - SPRUCE_WALL_HANGING_SIGN
+  - BIRCH_HANGING_SIGN
+  - BIRCH_WALL_HANGING_SIGN
+  - JUNGLE_HANGING_SIGN
+  - JUNGLE_WALL_HANGING_SIGN
+  - ACACIA_HANGING_SIGN
+  - ACACIA_WALL_HANGING_SIGN
+  - DARK_OAK_HANGING_SIGN
+  - DARK_OAK_WALL_HANGING_SIGN
+  - MANGROVE_HANGING_SIGN
+  - MANGROVE_WALL_HANGING_SIGN
+  - CHERRY_HANGING_SIGN
+  - CHERRY_WALL_HANGING_SIGN
+  - BAMBOO_HANGING_SIGN
+  - BAMBOO_WALL_HANGING_SIGN
+  - CRIMSON_HANGING_SIGN
+  - CRIMSON_WALL_HANGING_SIGN
+  - WARPED_HANGING_SIGN
+  - WARPED_WALL_HANGING_SIGN
+  - NETHER_PORTAL
+  - END_PORTAL
+  - END_GATEWAY
+  - SPAWNER
+
+# 声音设置
+sounds:
+  pickup: ENTITY_ITEM_PICKUP
+  place: BLOCK_GRAVEL_PLACE
+  volume: 1.0
+  pitch: 1.0
+
+# 消息设置
+messages:
+  prefix: "&8[&6CarryOn&8] &7"
+  stack-full: "&c无法堆叠更多生物。"
+  reload-success: "&a配置重载成功。"
+  no-permission: "&c你没有权限执行此操作。"
+  world-blacklisted: "&c你不能在这个世界使用 CarryOn。"
+  clear-success: "&a已清除玩家 {player} 的搬运状态。"
+  player-not-found: "&c未找到玩家: {player}"
